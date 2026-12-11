@@ -1,9 +1,14 @@
 # Big Data & Data Mining Pipeline
 
-Data mining pipeline implementing regression modeling, association rules, and clustering for the Big Data Analytics module (Group 26).
+An end-to-end data mining pipeline implementing regression modeling, association rule mining, and clustering on large-scale datasets.
 
-## Contents
-- `BDA-Source Codes-Dataset-G26/` — Source code and dataset for Group 26.
+## Key Features
+- Regression modeling for continuous target prediction
+- Association rule mining to discover frequent itemsets and patterns
+- Clustering analysis for unsupervised segmentation
 
-## Credits
-Developed as a group project (Group 26) for the Big Data Analytics module.
+## Project Structure
+- `BDA-Source Codes-Dataset-G26/` — Pipeline source code and datasets
+
+## Team
+Developed collaboratively by Group 26.
