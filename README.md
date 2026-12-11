@@ -1,10 +1,9 @@
-# Big Data Mining Pipeline
+# Big Data & Data Mining Pipeline
 
-Advanced data mining and exploratory data analytics pipeline applied against massive datasets.
+Data mining pipeline implementing regression modeling, association rules, and clustering for the Big Data Analytics module (Group 26).
 
-## Features
-* Actionable reporting generated via Naive Bayes logic and Regression modeling.
-* Implementation of associative rules and K-means clustering techniques.
-* Translations of dense, unstructured big data into strategic business insights.
+## Contents
+- `BDA-Source Codes-Dataset-G26/` — Source code and dataset for Group 26.
 
-*Academic Project - Year 3*
+## Credits
+Developed as a group project (Group 26) for the Big Data Analytics module.
