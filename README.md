@@ -1,14 +1,15 @@
 # Big Data & Data Mining Pipeline
 
-An end-to-end data mining pipeline implementing regression modeling, association rule mining, and clustering on large-scale datasets.
+Data mining analysis on traffic telemetry (`traffic_2.csv`) covering regression modeling, association rule mining, and clustering.
 
-## Key Features
-- Regression modeling for continuous target prediction
-- Association rule mining to discover frequent itemsets and patterns
-- Clustering analysis for unsupervised segmentation
-
-## Project Structure
-- `BDA-Source Codes-Dataset-G26/` — Pipeline source code and datasets
+## Repository Structure
+``text
+├── data/
+│   └── traffic_2.csv              # Traffic dataset (~24 MB)
+├── docs/
+│   └── BDA-Group-Report-G26.pdf   # Technical report & methodology
+└── README.md
+``
 
 ## Team
 Developed collaboratively by Group 26.
